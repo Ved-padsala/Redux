@@ -5,6 +5,7 @@ function App() {
 
   return (
  <div>
+  <h1 className='text-2xl text-center'> this is a counter feature</h1>
 <Counter/>
  </div>
   )
